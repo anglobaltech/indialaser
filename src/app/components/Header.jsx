@@ -20,8 +20,6 @@ export default function Navbar() {
     { name: "CO2 Laser Marking Machine", link: "/laser-machines/co2-laser" },
     { name: "UV Laser Marking Machine", link: "/laser-machines/uv-laser" },
     { name: "Laser Welding Machine", link: "/laser-machines/laser-welding-machine" },
-    { name: "Universal Testing Machine I", link: "/other-products/solar-testing-equipments/universal-testing-machineI" },
-    { name: "Universal Testing Machine II", link: "/other-products/solar-testing-equipments/universal-testing-machineII" },
     { name: "XRF Machine", link: "/other-products/gold-testing-equiments/xrf-machine" },
     { name: "Fire Assay Furnace", link: "/other-products/gold-testing-equiments/fire-assay-furnace" },
     { name: "Cupellation Furnace", link: "/other-products/gold-testing-equiments/cupellation-furnace" },
@@ -171,22 +169,6 @@ export default function Navbar() {
                     </div>
                   </div> */}
 
-                  <div className="relative group/sub">
-                    {/* Changed from Link to button so it doesn't redirect on click */}
-                    <button
-                      type="button"
-                      className="w-full flex justify-between items-center px-4 py-3 font-['Inter',sans-serif] text-sm font-medium normal-case text-gray-700 border-b border-gray-100 hover:bg-red-50 hover:text-[#e63946] text-left"
-                    >
-                      Solar Panel Machine <span className="text-[10px]">▶</span>
-                    </button>
-
-                    <div className="absolute left-full top-0 min-w-[240px] bg-white border-t-2 border-[#e63946] shadow-xl rounded-b-md opacity-0 invisible group-hover/sub:opacity-100 group-hover/sub:visible transition-all duration-150">
-                      {/* Fixed minor typo 'I' at the end of the URL path if needed */}
-                      <Link href="/other-products/solar-testing-equipments/universal-testing-machineI" className="block px-5 py-3 font-['Inter',sans-serif] text-sm font-medium text-gray-700 border-b border-gray-100 hover:bg-gray-50 hover:text-[#e63946] transition-colors">Universal Testing Machine I</Link>
-                      <Link href="/other-products/solar-testing-equipments/universal-testing-machineII" className="block px-5 py-3 font-['Inter',sans-serif] text-sm font-medium text-gray-700 last:border-none hover:bg-gray-50 hover:text-[#e63946] transition-colors">Universal Testing Machine II</Link>
-                    </div>
-                  </div>
-
                   {/* <div className="relative group/sub">
                     <Link href="/other-products/Toys-testing" className="flex justify-between items-center px-4 py-3 font-['Inter',sans-serif] text-sm font-medium normal-case text-gray-700 last:border-none hover:bg-red-50 hover:text-[#e63946]">
                       Toys Testing <span className="text-[10px]">▶</span>
@@ -323,15 +305,6 @@ export default function Navbar() {
               <div className={`overflow-hidden transition-all duration-300 ${openDropdowns.toysTesting ? "max-h-[500px]" : "max-h-0"}`}>
                 <Link href="/other-products/Toys-testing/t1" className="block py-2.5 pl-12 text-xs text-gray-400 border-b border-white/5 hover:text-white" onClick={() => setMenuOpen(false)}>Toys Testing I</Link>
                 <Link href="/other-products/Toys-testing/t2" className="block py-2.5 pl-12 text-xs text-gray-400 border-b border-white/5 hover:text-white" onClick={() => setMenuOpen(false)}>Toys Testing II</Link>
-              </div>
-
-              <div className="flex justify-between items-center p-3 pl-6 font-['Inter',sans-serif] text-xs text-gray-300 bg-black/10 cursor-pointer hover:text-white" onClick={() => toggleDropdown("solarPanel")}>
-                <span>Solar Panel Equipment</span>
-                <span className={`text-[10px] transition-transform duration-200 ${openDropdowns.solarPanel ? "rotate-180" : ""}`}>▼</span>
-              </div>
-              <div className={`overflow-hidden transition-all duration-300 ${openDropdowns.solarPanel ? "max-h-[500px]" : "max-h-0"}`}>
-                <Link href="/other-products\solar-testing-equipments\universal-testing-machineI" className="block py-2.5 pl-12 text-xs text-gray-400 border-b border-white/5 hover:text-white" onClick={() => setMenuOpen(false)}>UNIVERSAL TESTING MACHINE I</Link>
-                <Link href="/other-products\solar-testing-equipments\universal-testing-machineII" className="block py-2.5 pl-12 text-xs text-gray-400 border-b border-white/5 hover:text-white" onClick={() => setMenuOpen(false)}>UNIVERSAL TESTING MACHINE II</Link>
               </div>
             </div>
           </div>
