@@ -4,7 +4,7 @@ export async function POST(req) {
   try {
     const body = await req.json();
     // Destructure captcha from body
-    const { name, email, enquiryType, message, captcha } = body;
+    const { name, email, phone, enquiryType, message, captcha } = body;
 
     // Verify Captcha
     // const verifyRes = await fetch(
@@ -46,6 +46,7 @@ export async function POST(req) {
         <h2>New Enquiry Received From India Laser</h2>
         <p><strong>Name:</strong> ${name}</p>
         <p><strong>Email:</strong> ${email}</p>
+        <p><strong>Mobile:</strong> ${phone}</p>
         <p><strong>Type:</strong> ${enquiryType}</p>
         <p><strong>Message:</strong> ${message}</p>
       `,
