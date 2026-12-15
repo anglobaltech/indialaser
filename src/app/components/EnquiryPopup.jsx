@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useState, useEffect } from "react";
 import Image from "next/image";
 
 export default function EnquiryPopup({ onClose }) {
@@ -13,6 +13,14 @@ export default function EnquiryPopup({ onClose }) {
   });
 
   const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    const handleEscape = (e) => {
+      if (e.key === "Escape") onClose();
+    };
+    window.addEventListener("keydown", handleEscape);
+    return () => window.removeEventListener("keydown", handleEscape);
+  }, [onClose]);
 
   const handleSubmit = async (e) => {
     e.preventDefault();
@@ -29,7 +37,9 @@ export default function EnquiryPopup({ onClose }) {
         },
         body: JSON.stringify({
           name: form.name,
+          phone: form.phone,
           email: form.email,
+          type: form.type || "Popup Enquiry",
           enquiryType: form.type || "Popup Enquiry",
           message: form.message || `Phone: ${form.phone}`,
           captcha: "skip",
@@ -52,10 +62,16 @@ export default function EnquiryPopup({ onClose }) {
   };
 
   return (
-    <div className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/60 px-0 sm:px-4">
+    <div
+      onClick={onClose}
+      className="fixed inset-0 z-[1200] flex items-end sm:items-center justify-center bg-black/60 backdrop-blur-[2px] px-0 sm:px-4"
+    >
 
       {/* Card — slides up on mobile, centered on sm+ */}
-      <div className="relative w-full sm:max-w-md bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl overflow-hidden">
+      <div
+        onClick={(e) => e.stopPropagation()}
+        className="relative w-full sm:max-w-md bg-white rounded-t-2xl sm:rounded-2xl shadow-2xl overflow-hidden"
+      >
 
         {/* Top accent bar */}
         <div className="h-1 w-full bg-gradient-to-r from-blue-600 to-blue-400" />

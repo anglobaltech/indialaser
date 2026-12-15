@@ -139,12 +139,137 @@ function FAQItem({ q, a, isOpen, onToggle }) {
   );
 }
 
-export default function Hero() {
-  const images = ["/images/home.png", "/images/home2.png"];
+const heroSlides = [
+  {
+    id: "industrial-lasers",
+    image: "/images/home-slider-1.webp",
+    alt: "Indialaser fiber laser marking and cutting machines for industrial use",
+    badge: "India's Trusted Laser Machine Manufacturer",
+    headingStart: "Laser Marking, Cutting & Engraving Machines for",
+    headingHighlight: "Industries",
+    description:
+      "Industrial-grade laser marking machines, laser cutting machines, and laser engraving systems — trusted by 1,000+ manufacturing sectors in India for precision, durability, and high performance.",
+    primaryCtaLabel: "Get a Free Quote",
+    secondaryCtaLabel: "Explore Laser Machines",
+    secondaryCtaHref: "/laser-machines",
+    features: [
+      { icon: "precision", line1: "High", line2: "Precision" },
+      { icon: "durability", line1: "Industrial", line2: "Durability" },
+      { icon: "performance", line1: "Superior", line2: "Performance" },
+      { icon: "applications", line1: "Wide Industry", line2: "Applications" },
+    ],
+  },
+  {
+    id: "fiber-co2-lasers",
+    image: "/images/home-slider-2.webp",
+    alt: "Advanced fiber laser and CO2 laser marking machines by Indialaser India",
+    badge: "Precision Fiber & CO₂ Laser Systems",
+    headingStart: "Fiber Laser & CO₂ Laser Machines Built for",
+    headingHighlight: "Precision",
+    description:
+      "Our fiber laser and CO₂ laser systems deliver sub-micron accuracy, high speed, and long-term reliability across automotive, electronics, jewellery, and heavy engineering industries.",
+    primaryCtaLabel: "Get a Free Quote",
+    secondaryCtaLabel: "View Marking Machines",
+    secondaryCtaHref: "/laser-machines/laser-marking-machine",
+    features: [
+      { icon: "precision", line1: "Sub-Micron", line2: "Accuracy" },
+      { icon: "durability", line1: "100,000+ Hrs", line2: "Laser Source" },
+      { icon: "performance", line1: "High-Speed", line2: "Galvo Scan" },
+      { icon: "applications", line1: "28+ Cities", line2: "Pan-India Support" },
+    ],
+  },
+  {
+    id: "xrf-gold-testing",
+    image: "/images/home-slider-3.webp",
+    alt: "Indialaser XRF gold testing machine for non-destructive purity analysis",
+    badge: "India's Trusted Gold Testing Equipment",
+    headingStart: "Non-Destructive XRF Gold Testing",
+    headingHighlight: "Machines",
+    description:
+      "High-precision X-Ray Fluorescence (XRF) analyzers for instant gold karat purity and multi-element precious metal testing — trusted by jewellers, hallmarking centres, and refineries across India.",
+    primaryCtaLabel: "Get a Free Quote",
+    secondaryCtaLabel: "Explore XRF Machine",
+    secondaryCtaHref: "/other-products/gold-testing-equiments/xrf-machine",
+    features: [
+      { icon: "precision", line1: "99.99% Purity", line2: "Accuracy" },
+      { icon: "durability", line1: "100%", line2: "Non-Destructive" },
+      { icon: "performance", line1: "Fast Results", line2: "In Seconds" },
+      { icon: "applications", line1: "BIS & Assay", line2: "Compliance" },
+    ],
+  },
+  {
+    id: "cupellation-furnace",
+    image: "/images/home-slider-4.webp",
+    alt: "Indialaser Cupellation Furnace Machine for precision gold fire assay testing",
+    badge: "Precision Fire Assay & Gold Refining",
+    headingStart: "High-Temperature Cupellation Furnace",
+    headingHighlight: "Machines",
+    description:
+      "Engineered for accurate gold and silver fire assay recovery with ±2°C PID temperature control up to 1100°C — trusted by BIS hallmarking centres, refineries, and assay laboratories across India.",
+    primaryCtaLabel: "Get a Free Quote",
+    secondaryCtaLabel: "Explore Cupellation Furnace",
+    secondaryCtaHref: "/other-products/gold-testing-equiments/cupellation-furnace",
+    features: [
+      { icon: "precision", line1: "±2°C PID", line2: "Temp Accuracy" },
+      { icon: "durability", line1: "Up to 1100°C", line2: "SiC Heating" },
+      { icon: "performance", line1: "18 Cupels", line2: "Batch Capacity" },
+      { icon: "applications", line1: "BIS & Assay", line2: "Lab Ready" },
+    ],
+  },
+];
 
+function FeatureIcon({ name }) {
+  switch (name) {
+    case "precision":
+      return (
+        <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="7" />
+          <circle cx="12" cy="12" r="2.2" />
+          <line x1="12" y1="2" x2="12" y2="6" />
+          <line x1="12" y1="18" x2="12" y2="22" />
+          <line x1="2" y1="12" x2="6" y2="12" />
+          <line x1="18" y1="12" x2="22" y2="12" />
+        </svg>
+      );
+    case "durability":
+      return (
+        <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M12 2.5l7.5 3.2v5.8c0 4.9-3.2 9.1-7.5 10.5-4.3-1.4-7.5-5.6-7.5-10.5V5.7L12 2.5z" />
+          <path d="M9 12.2l2.1 2.1 4-4.2" />
+        </svg>
+      );
+    case "performance":
+      return (
+        <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <polygon points="13 2 4 14 11.5 14 10.5 22 20 10 12.5 10 13 2" />
+        </svg>
+      );
+    case "applications":
+    default:
+      return (
+        <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      );
+  }
+}
+
+
+export default function Hero() {
   const [current, setCurrent] = useState(0);
+  const [touchStartX, setTouchStartX] = useState(null);
   const [showPopup, setShowPopup] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
+
+  const totalSlides = heroSlides.length;
+
+  const goToSlide = (index) => {
+    setCurrent((index + totalSlides) % totalSlides);
+  };
+
+  const nextSlide = () => goToSlide(current + 1);
+  const prevSlide = () => goToSlide(current - 1);
 
   useEffect(() => {
     const timer = setTimeout(() => {
@@ -155,122 +280,245 @@ export default function Hero() {
 
   useEffect(() => {
     const interval = setInterval(() => {
-      setCurrent((prev) => (prev + 1) % images.length);
-    }, 8000);
+      setCurrent((prev) => (prev + 1) % totalSlides);
+    }, 5000);
     return () => clearInterval(interval);
-  }, []);
+  }, [current, totalSlides]);
+
+  const handleTouchStart = (e) => {
+    setTouchStartX(e.touches[0].clientX);
+  };
+
+  const handleTouchEnd = (e) => {
+    if (touchStartX === null) return;
+    const diff = touchStartX - e.changedTouches[0].clientX;
+    if (Math.abs(diff) > 45) {
+      if (diff > 0) nextSlide();
+      else prevSlide();
+    }
+    setTouchStartX(null);
+  };
+
+  const handleKeyDown = (e) => {
+    if (e.key === "ArrowRight") nextSlide();
+    else if (e.key === "ArrowLeft") prevSlide();
+  };
 
   return (
     <main>
       {/* ── HERO SLIDER ── */}
-      <section className="relative w-full h-[55vh] sm:h-[65vh] md:h-[90vh] overflow-hidden">
+      <section
+        aria-roledescription="carousel"
+        aria-label="Featured Laser Machines"
+        tabIndex={0}
+        onKeyDown={handleKeyDown}
+        onTouchStart={handleTouchStart}
+        onTouchEnd={handleTouchEnd}
+        className="relative w-full min-h-[calc(100svh-61px)] sm:min-h-[calc(100svh-65px)] lg:h-[calc(100vh-65px)] xl:h-[calc(100vh-73px)] lg:min-h-[560px] overflow-hidden bg-[#020d22] outline-none select-none"
+      >
+        {/* Sliding Track */}
         <div
-          className="flex transition-transform duration-700 h-full"
+          className="flex h-full w-full transition-transform duration-700 ease-out"
           style={{ transform: `translateX(-${current * 100}%)` }}
         >
-          {images.map((img, index) => (
-            <div key={index} className="relative w-full h-full flex-shrink-0">
-              <Image
-                src={img}
-                alt={
-                  index === 0
-                    ? "Indialaser fiber laser marking and cutting machines for industrial use"
-                    : "Advanced CO₂ laser engraving and soldering machines by Indialaser India"
-                }
-                fill
-                priority
-                sizes="100vw"
-                className="object-cover object-center"
-              />
-            </div>
-          ))}
-        </div>
+          {heroSlides.map((slide, index) => {
+            const HeadingTag = index === 0 ? "h1" : "h2";
+            return (
+              <div
+                key={slide.id}
+                aria-hidden={current !== index}
+                className="relative w-full min-h-[calc(100svh-61px)] sm:min-h-[calc(100svh-65px)] lg:h-full flex-shrink-0 flex items-center"
+              >
+                {/* Background Image */}
+                <Image
+                  src={slide.image}
+                  alt={slide.alt}
+                  fill
+                  priority={index === 0}
+                  sizes="100vw"
+                  className="object-cover object-[65%_center] lg:object-center"
+                />
 
-        <div className="absolute inset-0" style={{ background: "rgba(0,15,40,0.62)" }} />
+                {/* Layered Gradient Overlay: keeps left copy & right feature rail dark/crisp while sparks & machine glow */}
+                <div
+                  className="absolute inset-0 lg:hidden"
+                  style={{
+                    background:
+                      "linear-gradient(180deg, rgba(2,14,38,0.82) 0%, rgba(2,14,38,0.68) 55%, rgba(2,14,38,0.88) 100%)",
+                  }}
+                />
+                <div
+                  className="hidden lg:block absolute inset-0"
+                  style={{
+                    background:
+                      "linear-gradient(90deg, rgba(2,14,38,0.92) 0%, rgba(3,18,48,0.78) 38%, rgba(3,18,48,0.12) 64%, rgba(2,14,38,0.78) 100%)",
+                  }}
+                />
 
-        <div className="absolute inset-0 flex items-center">
-          <div
-            className="flex transition-transform duration-700 w-full h-full"
-            style={{ transform: `translateX(-${current * 100}%)` }}
-          >
-            {images.map((_, index) => (
-              <div key={index} className="w-full flex-shrink-0 flex items-center">
-                <div className="w-full md:w-2/3 lg:w-1/2 px-8 sm:px-12 md:px-20 py-6 md:py-10 flex flex-col gap-4">
-                  <div
-                    className="inline-block self-start text-xs font-semibold tracking-widest uppercase px-3 py-1 rounded-sm"
-                    style={{
-                      background: "rgba(255,255,255,0.12)",
-                      color: "#c8d9f0",
-                      border: "1px solid rgba(255,255,255,0.2)",
-                      letterSpacing: "0.12em",
-                    }}
-                  >
-                    India's Trusted Laser Machine Manufacturer
+                {/* Slide Content Grid */}
+                <div className="relative z-10 w-full max-w-[1440px] mx-auto px-6 sm:px-12 lg:px-16 py-12 sm:py-14 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-8">
+                  {/* Left Copy & Action Buttons */}
+                  <div className="w-full lg:max-w-[540px] xl:max-w-[580px] flex flex-col gap-4 sm:gap-5">
+                    <div className="inline-flex items-center self-start rounded-full px-3.5 sm:px-4 py-1.5 text-[10px] sm:text-xs font-semibold tracking-[0.12em] uppercase text-sky-100 border border-sky-400/55 bg-[#041b3d]/75 shadow-[0_0_18px_rgba(56,189,248,0.22)] backdrop-blur-sm">
+                      {slide.badge}
+                    </div>
+
+                    <div>
+                      <HeadingTag className="text-white text-[1.95rem] sm:text-4xl lg:text-[2.9rem] xl:text-[3.25rem] font-extrabold leading-[1.08] tracking-tight drop-shadow-[0_2px_12px_rgba(0,0,0,0.45)]">
+                        {slide.headingStart}{" "}
+                        <span className="text-[#44c2ff]">{slide.headingHighlight}</span>
+                      </HeadingTag>
+                      <div className="mt-3 w-20 h-[3px] rounded-full bg-gradient-to-r from-[#44c2ff] to-[#1d6ff2] shadow-[0_0_10px_rgba(68,194,255,0.7)]" />
+                    </div>
+
+                    <p className="text-slate-200/90 text-xs sm:text-sm md:text-[15px] leading-relaxed max-w-[490px]">
+                      {slide.description}
+                    </p>
+
+                    <div className="flex flex-wrap items-center gap-3 sm:gap-4 pt-1">
+                      <button
+                        type="button"
+                        onClick={() => setShowPopup(true)}
+                        className="group inline-flex items-center gap-2.5 rounded-lg px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-semibold text-white bg-gradient-to-r from-[#0066ff] via-[#0d78ff] to-[#1d9bf0] border border-sky-300/35 shadow-[0_4px_20px_rgba(0,115,255,0.45)] hover:shadow-[0_6px_26px_rgba(29,155,240,0.68)] hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200"
+                      >
+                        <span>{slide.primaryCtaLabel}</span>
+                        <svg
+                          className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1"
+                          viewBox="0 0 20 20"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden="true"
+                        >
+                          <line x1="4" y1="10" x2="16" y2="10" />
+                          <polyline points="11 5 16 10 11 15" />
+                        </svg>
+                      </button>
+
+                      <Link
+                        href={slide.secondaryCtaHref}
+                        className="group inline-flex items-center gap-2.5 rounded-lg px-5 sm:px-6 py-2.5 sm:py-3 text-xs sm:text-sm font-semibold text-white bg-[#041838]/70 hover:bg-[#0a2a5c]/85 border border-sky-400/55 hover:border-sky-300 backdrop-blur-sm hover:-translate-y-0.5 active:scale-[0.98] transition-all duration-200"
+                      >
+                        <span>{slide.secondaryCtaLabel}</span>
+                        <svg
+                          className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1"
+                          viewBox="0 0 20 20"
+                          fill="none"
+                          stroke="currentColor"
+                          strokeWidth="2"
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden="true"
+                        >
+                          <line x1="4" y1="10" x2="16" y2="10" />
+                          <polyline points="11 5 16 10 11 15" />
+                        </svg>
+                      </Link>
+                    </div>
+
+                    {/* Compact Mobile/Tablet Feature Strip */}
+                    <div className="grid grid-cols-2 gap-2.5 pt-2 lg:hidden max-w-md">
+                      {slide.features.map((feat, fIdx) => (
+                        <div
+                          key={fIdx}
+                          className="flex items-center gap-2.5 rounded-lg border border-sky-400/30 bg-[#051d42]/75 px-2.5 py-2 backdrop-blur-sm"
+                        >
+                          <span className="text-[#5ccbff] flex-shrink-0">
+                            <FeatureIcon name={feat.icon} />
+                          </span>
+                          <span className="text-[11px] font-medium text-slate-100 leading-tight">
+                            {feat.line1} {feat.line2}
+                          </span>
+                        </div>
+                      ))}
+                    </div>
                   </div>
 
-                  <h1 className="text-white text-2xl sm:text-4xl md:text-5xl lg:text-[3.25rem] font-bold leading-tight">
-                    {index === 0
-                      ? "Laser Marking, Cutting & Engraving Machines for Industries"
-                      : "Fiber Laser & CO₂ Laser Machines Built for Precision Engineering"}
-                  </h1>
-
-                  <p
-                    className="text-blue-100 text-sm sm:text-base leading-relaxed max-w-lg"
-                    style={{ opacity: 0.85 }}
-                  >
-                    {index === 0
-                      ? "Industrial-grade laser marking machines, laser cutting machines, and laser soldering systems — trusted by 1,000+ manufacturers across India for precision, durability, and efficiency."
-                      : "Our fiber laser and CO₂ laser systems deliver sub-micron accuracy, high speed, and long-term reliability across automotive, electronics, jewellery, and heavy engineering industries."}
-                  </p>
-
-                  <div className="flex flex-col sm:flex-row gap-3 mt-1">
-                    <Link href="/contact-us">
-                      <button
-                        className="text-white text-sm font-medium px-7 py-2.5 rounded transition-all"
-                        style={{ background: NAV, border: `1px solid ${NAV}` }}
-                        onMouseEnter={(e) => (e.currentTarget.style.background = NAV_DARK)}
-                        onMouseLeave={(e) => (e.currentTarget.style.background = NAV)}
-                      >
-                        Get a Free Quote
-                      </button>
-                    </Link>
-                    <Link href="/laser-machines">
-                      <button
-                        className="text-white text-sm font-medium px-7 py-2.5 rounded transition-all"
-                        style={{
-                          background: "transparent",
-                          border: "1px solid rgba(255,255,255,0.45)",
-                        }}
-                        onMouseEnter={(e) =>
-                          (e.currentTarget.style.background = "rgba(255,255,255,0.1)")
-                        }
-                        onMouseLeave={(e) =>
-                          (e.currentTarget.style.background = "transparent")
-                        }
-                      >
-                        Explore Laser Machines
-                      </button>
-                    </Link>
+                  {/* Right Vertical Feature Rail (Desktop) */}
+                  <div className="hidden lg:flex flex-col justify-center gap-4 pl-6 pr-2 border-l border-sky-400/25 flex-shrink-0">
+                    {slide.features.map((feat, fIdx) => (
+                      <div key={fIdx} className="group flex items-center gap-3.5">
+                        <div className="w-11 h-11 rounded-xl border border-sky-400/45 bg-[#051d42]/80 group-hover:border-sky-300 group-hover:bg-[#082b60]/90 flex items-center justify-center text-[#5ccbff] shadow-[0_0_12px_rgba(56,189,248,0.18)] transition-all duration-200 flex-shrink-0">
+                          <FeatureIcon name={feat.icon} />
+                        </div>
+                        <div className="text-[13px] font-medium text-slate-100 leading-tight whitespace-nowrap">
+                          <div>{feat.line1}</div>
+                          <div>{feat.line2}</div>
+                        </div>
+                      </div>
+                    ))}
                   </div>
                 </div>
               </div>
-            ))}
-          </div>
+            );
+          })}
         </div>
 
-        <div className="absolute bottom-5 left-1/2 -translate-x-1/2 flex gap-2">
-          {images.map((_, index) => (
-            <button
-              key={index}
-              onClick={() => setCurrent(index)}
-              className="transition-all duration-300 rounded-full"
-              style={{
-                width: current === index ? 24 : 8,
-                height: 8,
-                background: current === index ? WHITE : "rgba(255,255,255,0.4)",
-              }}
-            />
-          ))}
+        {/* Previous / Next Navigation Arrows */}
+        <button
+          type="button"
+          onClick={prevSlide}
+          aria-label="Previous slide"
+          className="hidden sm:flex items-center justify-center absolute left-3 xl:left-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-[#041838]/65 hover:bg-[#0a2d66]/90 border border-sky-400/40 hover:border-sky-300 text-white backdrop-blur-sm shadow-lg transition-all duration-200"
+        >
+          <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <polyline points="15 18 9 12 15 6" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          onClick={nextSlide}
+          aria-label="Next slide"
+          className="hidden sm:flex items-center justify-center absolute right-3 xl:right-5 top-1/2 -translate-y-1/2 z-20 w-10 h-10 rounded-full bg-[#041838]/65 hover:bg-[#0a2d66]/90 border border-sky-400/40 hover:border-sky-300 text-white backdrop-blur-sm shadow-lg transition-all duration-200"
+        >
+          <svg className="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+            <polyline points="9 18 15 12 9 6" />
+          </svg>
+        </button>
+
+        {/* Bottom Controls: Pagination Dots & Mobile Arrows */}
+        <div className="absolute bottom-4 sm:bottom-5 left-1/2 -translate-x-1/2 z-20 flex items-center gap-3 px-3.5 py-1.5 rounded-full bg-[#03122b]/70 border border-sky-400/25 backdrop-blur-sm">
+          <button
+            type="button"
+            onClick={prevSlide}
+            aria-label="Previous slide"
+            className="sm:hidden text-slate-200 hover:text-white p-0.5"
+          >
+            <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6" />
+            </svg>
+          </button>
+
+          <div className="flex items-center gap-2">
+            {heroSlides.map((slide, index) => (
+              <button
+                key={slide.id}
+                type="button"
+                onClick={() => goToSlide(index)}
+                aria-label={`Go to slide ${index + 1}`}
+                aria-current={current === index ? "true" : undefined}
+                className={`h-2 rounded-full transition-all duration-300 ${
+                  current === index
+                    ? "w-8 bg-[#38bdf8] shadow-[0_0_10px_rgba(56,189,248,0.8)]"
+                    : "w-2.5 bg-white/40 hover:bg-white/75"
+                }`}
+              />
+            ))}
+          </div>
+
+          <button
+            type="button"
+            onClick={nextSlide}
+            aria-label="Next slide"
+            className="sm:hidden text-slate-200 hover:text-white p-0.5"
+          >
+            <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6" />
+            </svg>
+          </button>
         </div>
       </section>
 
