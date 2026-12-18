@@ -18,11 +18,12 @@ const productCategories = [
   {
     id: "testing",
     badge: "gold testing machine",
-    heading: "XRF Machine",
+    heading: "XRF Gold Testing Machine",
+    detailsHref: "/other-products/gold-testing-equiments/xrf-machine",
     body: [
       "XRF Gold Testing Machines are advanced analytical instruments designed for accurate, non-destructive gold purity analysis and precious metal composition testing in modern jewellery, trading, and refinery industries. These machines use X-Ray Fluorescence (XRF) technology to deliver fast and precise measurement of gold karat value and alloying element content without damaging the sample.",
-      "XRF gold testing technology provides excellent accuracy, reliable results, and consistent performance, making it ideal for hallmarking centres, jewellery manufacturers, gold traders, pawn shops, and quality control laboratories. The process ensures accurate identification of gold purity while eliminating the need for acid testing, fire assay, or any destructive method.",
-      "These machines are suitable for testing gold jewellery, gold bars, coins, dental gold, electronic scrap, plated items, and precious metal alloys. With programmable control systems and high-speed analysis, XRF Gold Testing Machines improve testing efficiency, traceability, and compliance with BIS and international purity standards.",
+      "XRF gold testing technology provides excellent accuracy, reliable results, and consistent performance, making it ideal for hallmarking centres, jewellery manufacturers, gold traders, pawn shops, and quality control laboratories — eliminating the need for acid testing, fire assay, or destructive methods.",
+      "Suitable for testing gold jewellery, gold bars, coins, dental gold, electronic scrap, plated items, and precious metal alloys with full traceability and compliance with BIS and international purity standards.",
     ],
     img: {
       src: "/laser-machines/xrf-gold file.png",
@@ -31,60 +32,181 @@ const productCategories = [
     imageFirst: true,
   },
   {
-    id: "solar panel",
-    badge: "solar panel testing",
-    heading: "Universal Testing Machine (Double Arm)",
+    id: "cutting",
+    badge: "Laser cutting & soldering",
+    heading: "Fiber Laser Cutting & Soldering Systems",
+    detailsHref: "/laser-machines/laser-soldering-machine",
     body: [
-      "The Universal Testing Machine (Double Arm) for Solar Testing — also known as a Twin-Column UTM or Dual-Arm UTM for PV module testing — is a high-capacity, high-precision mechanical testing instrument specifically engineered for the structural qualification of full-size solar photovoltaic (PV) modules.",
-      "Designed for solar panel frames, solar mounting structures, utility-scale racking systems, and large solar assembly components under controlled tensile, compressive, flexural, and shear loading. The twin-column frame provides a rigid, symmetric load path.",
-      "With a large, unobstructed test space capable of accommodating full-size solar modules (up to 2400 mm × 1200 mm with appropriate fixtures) for IEC 61215 static mechanical load testing, frame pull strength qualification, and module-level flexural and dynamic load testing.",
+      "Our laser soldering machines use a precision fiber laser beam for contactless soldering of PCBs, SMD components, and micro-electronic assemblies. Laser soldering eliminates mechanical stress and thermal damage, making it the preferred soldering solution for sensitive electronics manufacturing where traditional soldering methods fall short.",
+      "Indialaser's laser cutting and soldering systems process a wide range of materials including steel, aluminium, stainless steel, polymers, and rubber components. Each system supports 2D barcode integration, serial number tracking, and seamless connectivity with your existing production line — delivering consistent, audit-ready results.",
     ],
     img: {
-      src: "/other-products/double-arm.png",
-      alt: "Universal testing machine double arm for solar panel structural testing",
+      src: "/laser-machines/laser soldering(2).png",
+      alt: "Fiber laser cutting and soldering machine for industrial production in India",
     },
     imageFirst: false,
   },
   {
-    id: "cutting",
-    badge: "Laser cutting & soldering",
-    heading: "Fiber Laser Cutting & Soldering Systems",
+    id: "cupellation",
+    badge: "fire assay & gold refining",
+    heading: "Cupellation Furnace Machine",
+    detailsHref: "/other-products/gold-testing-equiments/cupellation-furnace",
     body: [
-      "Our laser soldering machines use a precision fiber laser beam for contactless soldering of PCBs, SMD components, and micro-electronic assemblies. Laser soldering eliminates mechanical stress and thermal damage, making it the preferred soldering solution for sensitive electronics manufacturing where traditional soldering methods fall short.",
-      "Indialaser's laser soldering systems can solder a wide range of materials including steel, aluminium, stainless steel, polymers, and rubber components. Each system supports 2D barcode integration, serial number tracking, and seamless connectivity with your existing production line — delivering consistent, audit-ready results.",
+      "Our Cupellation Furnace Machine is a high-temperature muffle furnace engineered specifically for the fire assay cupellation process — separating gold and silver from lead buttons with ±2°C PID temperature accuracy up to 1100°C.",
+      "Built with high-alumina refractory lining, Silicon Carbide (SiC) heating elements, and an oxidizing air circulation port, it accommodates up to 18 cupels per batch for consistent, high-purity prill recovery across BIS hallmarking centres, refineries, and mining assay laboratories.",
     ],
     img: {
-      src: "/laser-machines/laser soldering(2).png",
-      alt: "Fiber laser cutting machine for metal sheet cutting India",
+      src: "/other-products/CUPELLATION FURNACE.png",
+      alt: "Cupellation Furnace Machine for BIS hallmarking and fire assay gold testing",
     },
     imageFirst: true,
+  },
+];
+
+const machineCatalogue = [
+  {
+    name: "Fiber Laser Marking Machine",
+    category: "Laser Machines",
+    tag: "20W – 100W Fiber",
+    image: "/laser-machines/fiber-laser(2).png",
+    href: "/laser-machines/laser-marking-machine/fiber-laser-marking-machine",
+    desc: "High-speed permanent metal marking, deep engraving, QR codes, and serial numbers for automotive, tools, and jewellery.",
+  },
+  {
+    name: "CO₂ Laser Marking Machine",
+    category: "Laser Machines",
+    tag: "Non-Metal & Packaging",
+    image: "/laser-machines/co2 laser machine(1).png",
+    href: "/laser-machines/laser-marking-machine/co2-laser-marking-machine",
+    desc: "Clean, high-contrast marking and batch coding on wood, acrylic, leather, glass, paperboard, and pharma packaging.",
+  },
+  {
+    name: "UV Laser Marking Machine",
+    category: "Laser Machines",
+    tag: "355nm Cold Laser",
+    image: "/laser-machines/uv-laser.png",
+    href: "/laser-machines/laser-marking-machine/uv-laser-marking-machine",
+    desc: "Ultra-fine cold laser marking with zero thermal burn on delicate plastics, PCBs, glass, and medical devices.",
+  },
+  {
+    name: "Laser Cutting Machine",
+    category: "Laser Machines",
+    tag: "Sheet Metal Precision",
+    image: "/laser-machines/laser-cutting.png",
+    href: "/laser-machines/laser-cutting-machine",
+    desc: "High-accuracy fiber laser cutting for stainless steel, mild steel, brass, and aluminium sheets with burr-free edges.",
+  },
+  {
+    name: "Laser Welding Machine",
+    category: "Laser Machines",
+    tag: "Low Heat Distortion",
+    image: "/laser-machines/laser welding.jpeg",
+    href: "/laser-machines/laser-welding-machine",
+    desc: "Strong, clean precision metal joining with minimal heat-affected zone for fabrication, jewellery, and EV assemblies.",
+  },
+  {
+    name: "Laser Soldering Machine",
+    category: "Laser Machines",
+    tag: "PCB & Micro-Joints",
+    image: "/laser-machines/laser soldering(2).png",
+    href: "/laser-machines/laser-soldering-machine",
+    desc: "Contactless localized fiber laser soldering for sensitive electronic boards, connectors, and SMD components.",
+  },
+  {
+    name: "XRF Gold Testing Machine",
+    category: "Gold Testing & Furnaces",
+    tag: "99.99% Accuracy",
+    image: "/laser-machines/xrf-gold file.png",
+    href: "/other-products/gold-testing-equiments/xrf-machine",
+    desc: "Non-destructive karat purity and multi-element precious metal testing in seconds for showrooms and hallmarking centres.",
+  },
+  {
+    name: "Cupellation Furnace",
+    category: "Gold Testing & Furnaces",
+    tag: "Up to 1100°C PID",
+    image: "/other-products/CUPELLATION FURNACE.png",
+    href: "/other-products/gold-testing-equiments/cupellation-furnace",
+    desc: "Heavy-duty 18-cupel oxidizing furnace built for accurate fire assay gold and silver prill recovery.",
+  },
+  {
+    name: "Fire Assay Furnace",
+    category: "Gold Testing & Furnaces",
+    tag: "Refinery & Assay Lab",
+    image: "/laser-machines/assay-furnace.png",
+    href: "/other-products/gold-testing-equiments/fire-assay-furnace",
+    desc: "High-capacity smelting and fusion furnace designed for reliable gold ore and bullion assay laboratories.",
+  },
+];
+
+const industrySectors = [
+  {
+    title: "Jewellery & Hallmarking",
+    desc: "Non-destructive XRF purity testing, hallmark laser engraving, and precision gold soldering & welding.",
+    machines: "XRF Analyzer • Fiber Laser • Cupellation Furnace",
+    href: "/other-products/gold-testing-equiments",
+    icon: "gem",
+  },
+  {
+    title: "Automotive & EV Parts",
+    desc: "Permanent VIN, QR, DataMatrix traceability marking on engine blocks, gears, and EV battery packs.",
+    machines: "Fiber Laser Marking • Laser Welding",
+    href: "/laser-machines/laser-marking-machine/fiber-laser-marking-machine",
+    icon: "cog",
+  },
+  {
+    title: "Electronics & PCB",
+    desc: "Contactless laser soldering and 355nm UV cold marking on delicate microchips, PCBs, and connectors.",
+    machines: "UV Laser • Laser Soldering System",
+    href: "/laser-machines/laser-soldering-machine",
+    icon: "chip",
+  },
+  {
+    title: "Sheet Metal Fabrication",
+    desc: "High-speed CNC fiber laser cutting and structural welding for SS, MS, brass, copper, and aluminium.",
+    machines: "Laser Cutting • Fiber Laser Welding",
+    href: "/laser-machines/laser-cutting-machine",
+    icon: "layers",
+  },
+  {
+    title: "Pharma & Packaging",
+    desc: "Smudge-proof high-speed batch numbers, expiry dates, and barcodes on blisters, HDPE, glass, and cartons.",
+    machines: "CO₂ Laser • UV Laser Marking",
+    href: "/laser-machines/laser-marking-machine/co2-laser-marking-machine",
+    icon: "shield",
+  },
+  {
+    title: "Refineries & Assay Labs",
+    desc: "End-to-end fire assay workflow from fusion smelting and cupellation to multi-element XRF verification.",
+    machines: "Fire Assay • Cupellation • Muffle Furnace",
+    href: "/other-products/gold-testing-equiments/cupellation-furnace",
+    icon: "flame",
   },
 ];
 
 const faqItems = [
   {
     q: "What materials can your laser marking machines mark?",
-    a: "Our fiber laser and CO₂ laser marking machines permanently mark steel, aluminium, stainless steel, titanium, polymers, rubber, coated metals, and many more industrial materials — with high-contrast, durable results that survive polishing and post-processing.",
+    a: "Our fiber laser, UV laser, and CO₂ laser marking machines permanently mark steel, aluminium, stainless steel, titanium, gold, silver, polymers, glass, wood, leather, and coated metals — with high-contrast, durable results.",
   },
   {
-    q: "Do you provide laser machine installation and operator training?",
-    a: "Yes — every laser machine purchase includes on-site installation, full commissioning, and hands-on operator training so your team is productive from day one, anywhere in India.",
+    q: "How accurate is your XRF Gold Testing Machine?",
+    a: "Our XRF Gold Testing Machines deliver rapid, non-destructive karat purity and multi-element alloy analysis within seconds without damaging finished jewellery, bars, or coins — ideal for showrooms, refineries, and hallmarking centres.",
   },
   {
-    q: "What warranty do your laser machines carry?",
-    a: "We offer a 1-year comprehensive warranty on all laser machines, with optional Annual Maintenance Contracts (AMC) and extended service contracts available up to 3 years.",
+    q: "What is a Cupellation Furnace used for?",
+    a: "A Cupellation Furnace operates at 850°C–1100°C with an oxidizing atmosphere to separate pure gold and silver from lead buttons in magnesia cupels, ensuring accurate BIS-compliant fire assay recovery.",
+  },
+  {
+    q: "Do you provide machine installation and operator training?",
+    a: "Yes — every laser machine and gold testing system includes on-site installation, full commissioning, and hands-on operator training so your team is productive from day one, anywhere in India.",
   },
   {
     q: "Can laser machines be customised for my production line?",
-    a: "Absolutely. We offer custom laser machine configurations including field size, power output, conveyor integration, rotary attachments, and software API access — tailored to your specific production workflow.",
+    a: "Absolutely. We offer custom laser machine configurations including field size, wattage, conveyor integration, rotary attachments, fume extractors, and software API access tailored to your workflow.",
   },
   {
-    q: "What is the typical delivery timeline for a laser machine?",
-    a: "Standard laser machine models are dispatched within 7–10 working days. Custom-configured laser systems typically take 3–4 weeks depending on specifications.",
-  },
-  {
-    q: "Do you offer after-sales laser machine support across India?",
-    a: "Yes. We have a pan-India network of trained laser machine service engineers who provide prompt on-site support, preventive maintenance under AMC, and genuine spare parts supply across 28+ cities.",
+    q: "Do you offer after-sales support across India?",
+    a: "Yes. We have a pan-India network of trained service engineers across 28+ cities providing prompt on-site support, preventive maintenance under AMC, and genuine spare parts supply.",
   },
 ];
 
@@ -256,18 +378,76 @@ function FeatureIcon({ name }) {
 }
 
 
+function SectorIcon({ name }) {
+  switch (name) {
+    case "gem":
+      return (
+        <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <polygon points="6 3 18 3 22 9 12 21 2 9 6 3" />
+          <line x1="2" y1="9" x2="22" y2="9" />
+          <polyline points="12 21 8.5 9 12 3 15.5 9 12 21" />
+        </svg>
+      );
+    case "cog":
+      return (
+        <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="3.5" />
+          <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09a1.65 1.65 0 0 0-1-1.51 1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09a1.65 1.65 0 0 0 1.51-1 1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z" />
+        </svg>
+      );
+    case "chip":
+      return (
+        <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <rect x="6" y="6" width="12" height="12" rx="2" />
+          <rect x="9" y="9" width="6" height="6" rx="1" />
+          <line x1="9" y1="2" x2="9" y2="6" />
+          <line x1="15" y1="2" x2="15" y2="6" />
+          <line x1="9" y1="18" x2="9" y2="22" />
+          <line x1="15" y1="18" x2="15" y2="22" />
+          <line x1="2" y1="9" x2="6" y2="9" />
+          <line x1="2" y1="15" x2="6" y2="15" />
+          <line x1="18" y1="9" x2="22" y2="9" />
+          <line x1="18" y1="15" x2="22" y2="15" />
+        </svg>
+      );
+    case "layers":
+      return (
+        <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <polygon points="12 2 2 7 12 12 22 7 12 2" />
+          <polyline points="2 12 12 17 22 12" />
+          <polyline points="2 17 12 22 22 17" />
+        </svg>
+      );
+    case "shield":
+      return (
+        <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M12 2.5l7.5 3.2v5.8c0 4.9-3.2 9.1-7.5 10.5-4.3-1.4-7.5-5.6-7.5-10.5V5.7L12 2.5z" />
+          <path d="M9 12.2l2.1 2.1 4-4.2" />
+        </svg>
+      );
+    case "flame":
+    default:
+      return (
+        <svg className="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+          <path d="M12 2c.5 4.2-3 6.2-3 10a5 5 0 0 0 10 0c0-3.3-2.3-5.8-3.8-7.4-.3 1.8-1.4 2.8-2.2 3.1C13 5.5 12.7 3.6 12 2z" />
+        </svg>
+      );
+  }
+}
+
 export default function Hero() {
   const [current, setCurrent] = useState(0);
   const [touchStartX, setTouchStartX] = useState(null);
   const [showPopup, setShowPopup] = useState(false);
   const [openFaq, setOpenFaq] = useState(null);
+  const [activeCategory, setActiveCategory] = useState("All");
 
   const totalSlides = heroSlides.length;
 
   const goToSlide = (index) => {
     setCurrent((index + totalSlides) % totalSlides);
   };
-
+                           
   const nextSlide = () => goToSlide(current + 1);
   const prevSlide = () => goToSlide(current - 1);
 
@@ -523,81 +703,98 @@ export default function Hero() {
       </section>
 
       {/* ── ABOUT US CARD ── */}
-      <section className="bg-gray-50 py-10 px-6 md:px-16">
-        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-14 items-center">
+      <section className="bg-white py-14 sm:py-16 px-6 md:px-16 border-b border-gray-100">
+        <div className="max-w-7xl mx-auto grid md:grid-cols-2 gap-12 lg:gap-16 items-center">
           <div>
-            <span className="text-blue-600 text-xs font-bold tracking-widest uppercase">
+            <span className="inline-block text-blue-700 bg-blue-50 border border-blue-100 px-3 py-1 rounded-full text-xs font-bold tracking-widest uppercase">
               Who We Are
             </span>
-            <h2 className="text-3xl font-extrabold mt-2 mb-6 leading-tight">
-              India's Leading Laser Machine <br />
-              Manufacturer & Supplier
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-gray-900 mt-3 mb-5 leading-tight">
+              India&apos;s Leading Laser Machine <br />
+              Manufacturer &amp; Supplier
             </h2>
             <p className="text-gray-600 leading-relaxed mb-4">
               Indialaser specializes in advanced laser machines including fiber laser marking machines,
-              CO₂ laser cutting machines, laser engraving machines, and laser soldering systems. With
-              8+ years of experience, our mission is to deliver precision, innovation, and high-quality
-              laser technology to industries across India — from jewellery to heavy engineering.
+              CO₂ laser cutting machines, UV laser systems, laser welding &amp; soldering systems, and
+              precision gold testing equipment like XRF analyzers and cupellation furnaces.
             </p>
-            <p className="text-gray-600 leading-relaxed mb-8">
-              Trusted by 1,000+ clients across 28+ cities, we provide reliable laser machines designed
-              to enhance productivity and efficiency — backed by end-to-end after-sales support
-              including installation, AMC, and spare parts supply.
+            <p className="text-gray-600 leading-relaxed mb-7">
+              Trusted by 1,000+ clients across 28+ cities, we provide reliable industrial machines
+              designed to enhance productivity and accuracy — backed by end-to-end after-sales support
+              including installation, AMC, and genuine spare parts supply.
             </p>
-            <div className="flex gap-4 flex-wrap">
-              <div className="flex items-center gap-2 text-sm text-gray-700">
-                <span className="w-5 h-5 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-xs">
+            <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-7">
+              {[
+                { num: "1,000+", label: "Clients" },
+                { num: "28+", label: "Cities Served" },
+                { num: "8+ Yrs", label: "Experience" },
+                { num: "500+", label: "Installations" },
+              ].map((stat, idx) => (
+                <div
+                  key={idx}
+                  className="rounded-xl border border-blue-100 bg-gradient-to-b from-blue-50/70 to-white px-3 py-3 text-center"
+                >
+                  <div className="text-lg font-extrabold text-[#003B7E]">{stat.num}</div>
+                  <div className="text-[11px] font-medium text-gray-500 uppercase tracking-wide">{stat.label}</div>
+                </div>
+              ))}
+            </div>
+            <div className="flex gap-5 flex-wrap">
+              <div className="flex items-center gap-2 text-sm font-medium text-gray-700">
+                <span className="w-5 h-5 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs font-bold">
                   ✓
                 </span>
                 Pan-India Laser Machine Support
               </div>
-              <div className="flex items-center gap-2 text-sm text-gray-700">
-                <span className="w-5 h-5 rounded-full bg-blue-100 text-blue-600 flex items-center justify-center text-xs">
+              <div className="flex items-center gap-2 text-sm font-medium text-gray-700">
+                <span className="w-5 h-5 rounded-full bg-blue-100 text-blue-700 flex items-center justify-center text-xs font-bold">
                   ✓
                 </span>
-                Custom Laser Solutions
+                Custom Industrial Configurations
               </div>
             </div>
           </div>
 
           <div className="relative flex justify-center">
-            <div className="absolute -inset-4 bg-blue-100 rounded-3xl rotate-3" />
-            <div className="relative bg-white rounded-2xl shadow-xl p-10 flex items-center justify-center">
+            <div className="absolute -inset-4 bg-gradient-to-tr from-blue-100 to-sky-50 rounded-3xl rotate-3" />
+            <div className="relative bg-white rounded-2xl shadow-xl border border-gray-100 p-10 sm:p-12 flex flex-col items-center justify-center gap-4">
               <Image
                 src="/images/logoo.png"
                 alt="Indialaser - laser machine manufacturer and supplier India"
-                width={200}
-                height={200}
+                width={210}
+                height={210}
                 className="object-contain"
               />
+              <span className="text-xs font-semibold tracking-widest uppercase text-[#003B7E]/80">
+                Precision • Reliability • Support
+              </span>
             </div>
           </div>
         </div>
       </section>
 
-      {/* ── PRODUCT CATEGORIES ── */}
-      <section className="bg-gray-50 px-4 py-10">
-        {/* Section heading */}
-        <div className="text-center mb-14">
+      {/* ── FEATURED PRODUCT CATEGORIES ── */}
+      <section className="bg-gray-50 px-4 sm:px-6 py-14">
+        <div className="text-center mb-12">
           <span className="text-blue-600 text-xs font-bold tracking-widest uppercase">
-            What We Offer
+            Flagship Solutions
           </span>
           <h2 className="text-3xl font-bold text-gray-900 mt-2 tracking-wide uppercase">
-            Our Products
+            Featured Products
           </h2>
           <div className="mt-3 mx-auto w-14 h-1 bg-blue-600 rounded-full" />
         </div>
 
         <div className="max-w-7xl mx-auto space-y-10">
-          {productCategories.map((item, index) => (
+          {productCategories.map((item) => (
             <div
               key={item.id}
               className={`flex flex-col ${
                 item.imageFirst ? "md:flex-row" : "md:flex-row-reverse"
-              } bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100`}
+              } bg-white rounded-2xl overflow-hidden shadow-md border border-gray-100 hover:shadow-lg transition-shadow`}
             >
               {/* Image panel */}
-              <div className="md:w-[42%] bg-gradient-to-br from-gray-50 to-blue-50 flex items-center justify-center p-10 min-h-[300px]">
+              <div className="md:w-[42%] bg-gradient-to-br from-slate-50 to-blue-50 flex items-center justify-center p-10 min-h-[290px]">
                 <img
                   src={item.img.src}
                   alt={item.img.alt}
@@ -621,7 +818,7 @@ export default function Hero() {
                   {item.badge}
                 </span>
 
-                <h3 className="text-xl font-bold text-gray-900 mb-4 leading-snug">
+                <h3 className="text-xl sm:text-2xl font-bold text-gray-900 mb-4 leading-snug">
                   {item.heading}
                 </h3>
 
@@ -633,29 +830,169 @@ export default function Hero() {
                   ))}
                 </div>
 
-                <div className="mt-7 flex items-center gap-3">
-                  <Link href="/contact-us">
-                    <button
-                      className="text-sm font-semibold text-white px-6 py-2.5 rounded-lg transition-all"
-                      style={{ background: NAV }}
-                      onMouseEnter={(e) => (e.currentTarget.style.background = NAV_DARK)}
-                      onMouseLeave={(e) => (e.currentTarget.style.background = NAV)}
-                    >
-                      Enquire Now →
-                    </button>
-                  </Link>
-                  <Link href="/laser-machines">
-                    <button
-                      className="text-sm font-semibold px-6 py-2.5 rounded-lg border transition-all text-blue-700 hover:bg-blue-50"
-                      style={{ borderColor: "#93c5fd" }}
-                    >
-                      View Details
-                    </button>
+                <div className="mt-7 flex flex-wrap items-center gap-3">
+                  <button
+                    type="button"
+                    onClick={() => setShowPopup(true)}
+                    className="text-sm font-semibold text-white px-6 py-2.5 rounded-lg transition-all"
+                    style={{ background: NAV }}
+                    onMouseEnter={(e) => (e.currentTarget.style.background = NAV_DARK)}
+                    onMouseLeave={(e) => (e.currentTarget.style.background = NAV)}
+                  >
+                    Enquire Now →
+                  </button>
+                  <Link
+                    href={item.detailsHref}
+                    className="text-sm font-semibold px-6 py-2.5 rounded-lg border transition-all text-blue-700 hover:bg-blue-50"
+                    style={{ borderColor: "#93c5fd" }}
+                  >
+                    View Details
                   </Link>
                 </div>
               </div>
             </div>
           ))}
+        </div>
+      </section>
+
+      {/* ── COMPLETE MACHINE PORTFOLIO (INTERACTIVE FILTER GRID) ── */}
+      <section className="bg-white py-16 px-4 sm:px-6 border-t border-gray-100">
+        <div className="max-w-7xl mx-auto">
+          <div className="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
+            <div>
+              <span className="text-blue-600 text-xs font-bold tracking-widest uppercase">
+                Complete Range
+              </span>
+              <h2 className="text-3xl font-extrabold text-gray-900 mt-1.5">
+                Explore Our Industrial Machines
+              </h2>
+              <p className="text-sm text-gray-600 mt-2 max-w-2xl">
+                Browse our full lineup of fiber, CO₂, and UV laser machines alongside precision gold
+                testing analyzers and high-temperature assay furnaces.
+              </p>
+            </div>
+
+            <div className="inline-flex flex-wrap gap-2 bg-slate-100 p-1.5 rounded-xl self-start">
+              {["All", "Laser Machines", "Gold Testing & Furnaces"].map((tab) => (
+                <button
+                  key={tab}
+                  type="button"
+                  onClick={() => setActiveCategory(tab)}
+                  className={`px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold transition-all ${
+                    activeCategory === tab
+                      ? "bg-[#003B7E] text-white shadow-sm"
+                      : "text-gray-600 hover:text-gray-900 hover:bg-white/70"
+                  }`}
+                >
+                  {tab}
+                </button>
+              ))}
+            </div>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-7">
+            {machineCatalogue
+              .filter((m) => activeCategory === "All" || m.category === activeCategory)
+              .map((machine) => (
+                <div
+                  key={machine.name}
+                  className="group bg-white rounded-2xl border border-gray-200 overflow-hidden shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col"
+                >
+                  <div className="relative h-56 bg-gradient-to-br from-slate-50 to-blue-50/70 flex items-center justify-center p-6 border-b border-gray-100 overflow-hidden">
+                    <span className="absolute top-3 left-3 text-[11px] font-semibold px-2.5 py-1 rounded-full bg-white/90 text-[#003B7E] border border-blue-100 shadow-xs">
+                      {machine.tag}
+                    </span>
+                    <img
+                      src={machine.image}
+                      alt={machine.name}
+                      className="max-h-44 w-auto object-contain group-hover:scale-105 transition-transform duration-300"
+                    />
+                  </div>
+
+                  <div className="p-6 flex flex-col flex-1 justify-between">
+                    <div>
+                      <span className="text-[11px] font-bold uppercase tracking-wider text-blue-600">
+                        {machine.category}
+                      </span>
+                      <h3 className="text-lg font-bold text-gray-900 mt-1 mb-2">
+                        {machine.name}
+                      </h3>
+                      <p className="text-sm text-gray-600 leading-relaxed">
+                        {machine.desc}
+                      </p>
+                    </div>
+
+                    <div className="mt-5 pt-4 border-t border-gray-100 flex items-center justify-between gap-3">
+                      <Link
+                        href={machine.href}
+                        className="text-sm font-semibold text-[#003B7E] hover:text-blue-600 inline-flex items-center gap-1 transition-colors"
+                      >
+                        View Specs <span aria-hidden="true">→</span>
+                      </Link>
+                      <button
+                        type="button"
+                        onClick={() => setShowPopup(true)}
+                        className="text-xs font-semibold px-3.5 py-1.5 rounded-lg bg-blue-50 text-blue-700 hover:bg-[#003B7E] hover:text-white transition-colors"
+                      >
+                        Get Quote
+                      </button>
+                    </div>
+                  </div>
+                </div>
+              ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ── INDUSTRIES WE SERVE ── */}
+      <section className="relative bg-gradient-to-br from-[#04122b] via-[#092047] to-[#0c2d63] py-16 px-4 sm:px-6 overflow-hidden">
+        <div
+          className="absolute inset-0 opacity-20 pointer-events-none"
+          style={{
+            backgroundImage:
+              "radial-gradient(circle at 1px 1px, rgba(56,189,248,0.35) 1px, transparent 0)",
+            backgroundSize: "28px 28px",
+          }}
+        />
+        <div className="relative z-10 max-w-7xl mx-auto">
+          <div className="text-center mb-12">
+            <span className="inline-block text-sky-300 text-xs font-bold tracking-[0.16em] uppercase border border-sky-400/35 bg-sky-500/10 px-3.5 py-1 rounded-full">
+              Built For Every Sector
+            </span>
+            <h2 className="text-3xl sm:text-4xl font-extrabold text-white mt-3">
+              Industries We Serve Across India
+            </h2>
+            <p className="text-slate-300 text-sm sm:text-base mt-2 max-w-2xl mx-auto">
+              Purpose-built laser systems and precious metal testing equipment engineered for
+              high-throughput industrial environments.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+            {industrySectors.map((sector) => (
+              <Link
+                key={sector.title}
+                href={sector.href}
+                className="group rounded-2xl border border-sky-400/20 bg-white/[0.05] hover:bg-white/[0.09] hover:border-sky-300/50 p-6 backdrop-blur-sm transition-all duration-300 flex flex-col justify-between"
+              >
+                <div>
+                  <div className="w-12 h-12 rounded-xl border border-sky-400/40 bg-[#051b40] text-sky-300 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                    <SectorIcon name={sector.icon} />
+                  </div>
+                  <h3 className="text-lg font-bold text-white mb-2 group-hover:text-sky-300 transition-colors">
+                    {sector.title}
+                  </h3>
+                  <p className="text-sm text-slate-300 leading-relaxed mb-4">
+                    {sector.desc}
+                  </p>
+                </div>
+                <div className="pt-3 border-t border-white/10 flex items-center justify-between gap-2 text-xs text-sky-300 font-medium">
+                  <span>{sector.machines}</span>
+                  <span className="group-hover:translate-x-1 transition-transform" aria-hidden="true">→</span>
+                </div>
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 
@@ -723,100 +1060,121 @@ export default function Hero() {
       </section>
 
       {/* ── CLIENT REVIEWS SLIDER ── */}
-      <section className="bg-gray-100 py-12 px-4 overflow-hidden">
-        <h2 className="text-2xl md:text-3xl font-semibold text-center mb-10">
-          What Our Laser Machine Clients Say
-        </h2>
+      <section className="bg-gray-50 py-14 px-4 overflow-hidden border-t border-gray-100">
+        <div className="text-center mb-10">
+          <span className="text-blue-600 text-xs font-bold tracking-widest uppercase">
+            Client Testimonials
+          </span>
+          <h2 className="text-2xl md:text-3xl font-bold text-gray-900 mt-1.5">
+            What Our Clients Say
+          </h2>
+        </div>
 
         <div className="relative w-full overflow-hidden">
           <div className="flex gap-6 animate-scroll">
-            <div className="min-w-[300px] bg-white p-6 rounded-lg shadow-md">
-              <p className="text-gray-600 text-sm mb-4">
-                "Excellent laser marking machine quality! Our production efficiency increased
-                significantly after switching to Indialaser's fiber laser system."
-              </p>
-              <h4 className="font-semibold">Rahul Sharma</h4>
-              <span className="text-xs text-gray-500">Manufacturing Industry</span>
-            </div>
-
-            <div className="min-w-[300px] bg-white p-6 rounded-lg shadow-md">
-              <p className="text-gray-600 text-sm mb-4">
-                "Very reliable and precise laser engraving machines. The after-sales support team is
-                outstanding — quick response and genuine spare parts."
-              </p>
-              <h4 className="font-semibold">Neha Verma</h4>
-              <span className="text-xs text-gray-500">Jewellery Business</span>
-            </div>
-
-            <div className="min-w-[300px] bg-white p-6 rounded-lg shadow-md">
-              <p className="text-gray-600 text-sm mb-4">
-                "Highly recommended for industrial laser solutions. Their laser cutting machine ROI is
-                excellent — worth every penny for sheet metal fabrication."
-              </p>
-              <h4 className="font-semibold">Amit Gupta</h4>
-              <span className="text-xs text-gray-500">Engineering Firm</span>
-            </div>
-
-            {/* Duplicates for smooth loop */}
-            <div className="min-w-[300px] bg-white p-6 rounded-lg shadow-md">
-              <p className="text-gray-600 text-sm mb-4">
-                "Excellent laser marking machine quality! Our production efficiency increased
-                significantly after switching to Indialaser's fiber laser system."
-              </p>
-              <h4 className="font-semibold">Rahul Sharma</h4>
-            </div>
-
-            <div className="min-w-[300px] bg-white p-6 rounded-lg shadow-md">
-              <p className="text-gray-600 text-sm mb-4">
-                "Very reliable and precise laser engraving machines. The after-sales support team is
-                outstanding — quick response and genuine spare parts."
-              </p>
-              <h4 className="font-semibold">Neha Verma</h4>
-            </div>
+            {[
+              {
+                quote:
+                  "Excellent laser marking machine quality! Our production efficiency increased significantly after switching to Indialaser's fiber laser system.",
+                name: "Rahul Sharma",
+                role: "Manufacturing Industry",
+              },
+              {
+                quote:
+                  "Very reliable and precise laser engraving machines & XRF testing support. The after-sales team is outstanding — quick response and genuine parts.",
+                name: "Neha Verma",
+                role: "Jewellery Business",
+              },
+              {
+                quote:
+                  "Highly recommended for industrial laser solutions. Their laser cutting machine ROI is excellent — worth every penny for sheet metal fabrication.",
+                name: "Amit Gupta",
+                role: "Engineering Firm",
+              },
+              {
+                quote:
+                  "Excellent laser marking machine quality! Our production efficiency increased significantly after switching to Indialaser's fiber laser system.",
+                name: "Rahul Sharma",
+                role: "Manufacturing Industry",
+              },
+              {
+                quote:
+                  "Very reliable and precise laser engraving machines & XRF testing support. The after-sales team is outstanding — quick response and genuine parts.",
+                name: "Neha Verma",
+                role: "Jewellery Business",
+              },
+              {
+                quote:
+                  "Highly recommended for industrial laser solutions. Their laser cutting machine ROI is excellent — worth every penny for sheet metal fabrication.",
+                name: "Amit Gupta",
+                role: "Engineering Firm",
+              },
+            ].map((review, i) => (
+              <div
+                key={i}
+                className="min-w-[310px] max-w-[340px] bg-white p-6 rounded-xl shadow-sm border border-gray-100 flex flex-col justify-between"
+              >
+                <div>
+                  <div className="text-amber-400 text-sm mb-2 tracking-wider" aria-label="5 out of 5 stars">
+                    ★★★★★
+                  </div>
+                  <p className="text-gray-600 text-sm leading-relaxed mb-4">
+                    &ldquo;{review.quote}&rdquo;
+                  </p>
+                </div>
+                <div>
+                  <h4 className="font-semibold text-gray-900">{review.name}</h4>
+                  <span className="text-xs text-gray-500">{review.role}</span>
+                </div>
+              </div>
+            ))}
           </div>
         </div>
       </section>
 
       {/* ── HOW IT WORKS ── */}
-      <section className="bg-gray-400 px-10 py-14">
-        <div className="text-center">
-          <h2 className="text-3xl font-semibold text-black tracking-wide pb-10">
-            HOW TO BUY A LASER MACHINE FROM INDIALASER
+      <section className="bg-gradient-to-b from-slate-100 to-white px-6 sm:px-10 py-16 border-t border-gray-200/70">
+        <div className="text-center mb-12">
+          <span className="text-blue-600 text-xs font-bold tracking-widest uppercase">
+            Simple 4-Step Process
+          </span>
+          <h2 className="text-2xl sm:text-3xl font-bold text-gray-900 tracking-wide mt-1.5">
+            HOW TO BUY A MACHINE FROM INDIALASER
           </h2>
         </div>
-        <div className="max-w-7xl mx-auto px-6">
+        <div className="max-w-7xl mx-auto">
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-6">
             {[
               {
                 step: "01",
                 title: "Enquire",
-                body: "Reach out via our enquiry form or call us. Describe your laser marking, cutting, or engraving application and production volume requirements.",
+                body: "Reach out via our enquiry form or call us. Describe your laser marking, cutting, XRF, or furnace application and production volume.",
               },
               {
                 step: "02",
                 title: "Consult",
-                body: "Our laser machine engineers assess your requirements and recommend the most suitable fiber laser or CO₂ laser system for your industry.",
+                body: "Our engineers assess your material and accuracy requirements and recommend the ideal fiber laser, CO₂, or gold testing system.",
               },
               {
                 step: "03",
                 title: "Configure",
-                body: "We customise laser machine specifications — power, field size, software settings, rotary attachments, and accessories — to match your exact workflow.",
+                body: "We customise machine specifications — wattage, field size, software settings, rotary attachments, and accessories — to fit your workflow.",
               },
               {
                 step: "04",
                 title: "Install & Train",
-                body: "On-site laser machine delivery, full installation, commissioning, and hands-on operator training are included with every purchase across India.",
+                body: "On-site delivery, full installation, commissioning, and hands-on operator training are included with every purchase across India.",
               },
             ].map((s, i) => (
               <div
                 key={i}
-                className="bg-white p-6 rounded-lg shadow-md text-center hover:shadow-xl hover:-translate-y-2 hover:bg-blue-50 transition duration-300"
+                className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 text-center hover:shadow-xl hover:-translate-y-1.5 hover:border-blue-200 transition-all duration-300"
               >
-                <div className="w-12 h-12 rounded-full bg-blue-500 text-white font-bold text-lg flex items-center justify-center mx-auto mb-4">
+                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-[#003B7E] to-blue-600 text-white font-bold text-lg flex items-center justify-center mx-auto mb-4 shadow-md">
                   {s.step}
                 </div>
-                <h3 className="text-base font-semibold mb-2">{s.title}</h3>
-                <p className="text-gray-700 text-[14px] leading-relaxed">{s.body}</p>
+                <h3 className="text-base font-bold text-gray-900 mb-2">{s.title}</h3>
+                <p className="text-gray-600 text-[14px] leading-relaxed">{s.body}</p>
               </div>
             ))}
           </div>
@@ -824,47 +1182,58 @@ export default function Hero() {
       </section>
 
       {/* ── WHY CHOOSE US ── */}
-      <section className="bg-gray-100 py-10">
-        <div className="bg-gradient-to-br from-[#0f172a] via-[#1e3a8a] to-[#1d4ed8] py-4 text-center">
-          <h2 className="text-3xl font-semibold text-white tracking-wide">
-            WHY CHOOSE INDIALASER FOR LASER MACHINES
+      <section className="bg-gray-50 pb-14">
+        <div className="bg-gradient-to-br from-[#0f172a] via-[#1e3a8a] to-[#1d4ed8] py-7 px-4 text-center">
+          <h2 className="text-2xl sm:text-3xl font-bold text-white tracking-wide">
+            WHY CHOOSE INDIALASER
           </h2>
+          <p className="text-blue-100/80 text-sm mt-1">
+            Engineered for precision, backed by pan-India engineering support
+          </p>
         </div>
-        <div className="max-w-7xl mx-auto px-6 py-10">
+        <div className="max-w-7xl mx-auto px-6 pt-12">
           <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
             {[
               {
-                title: "8+ Years as Laser Machine Manufacturer",
-                body: "Over 8 years of delivering precision fiber laser and CO₂ laser solutions to industries across India — automotive, electronics, jewellery, pharma, and heavy engineering.",
+                icon: "cog",
+                title: "8+ Years Industrial Expertise",
+                body: "Over 8 years of delivering precision fiber laser, CO₂ laser, and gold testing solutions to automotive, electronics, jewellery, pharma, and refineries.",
               },
               {
-                title: "Custom Laser Machine Configurations",
-                body: "Every laser machine can be tailored to your production requirements — power output, field size, conveyor integration, rotary attachments, and software API access.",
+                icon: "layers",
+                title: "Custom Machine Configurations",
+                body: "Every system can be tailored to your requirements — power output, scan field size, conveyor integration, rotary attachments, and software API access.",
               },
               {
+                icon: "flame",
                 title: "Fast Delivery & On-Site Setup",
-                body: "Quick turnaround from order to laser machine installation — with on-site commissioning and operator training included for every purchase across India.",
+                body: "Quick turnaround from order to machine installation — with on-site commissioning and operator training included for every purchase across India.",
               },
               {
-                title: "Pan-India Laser Machine Support",
+                icon: "shield",
+                title: "Pan-India Service Support",
                 body: "Dedicated service engineers available across 28+ cities in India for prompt technical assistance, AMC servicing, and genuine spare parts supply.",
               },
               {
-                title: "Sub-Micron Laser Precision",
-                body: "Sub-micron accuracy on every laser marking, cutting, and engraving machine — ensuring your output consistently meets the strictest industrial quality standards.",
+                icon: "chip",
+                title: "Sub-Micron & Lab Precision",
+                body: "Sub-micron accuracy on every laser marking, cutting, and engraving system alongside BIS-grade XRF and fire assay reliability.",
               },
               {
-                title: "High ROI on Laser Machines",
-                body: "Reduce waste, lower rework costs, and improve cycle times — most clients recover their laser machine investment within 12 months of installation.",
+                icon: "gem",
+                title: "High ROI & Long Lifespan",
+                body: "Reduce waste, lower rework costs, and improve cycle times — most clients recover their machine investment within 12 months of installation.",
               },
             ].map((item, i) => (
               <div
                 key={i}
-                className="bg-white p-6 rounded-lg shadow-md hover:shadow-xl hover:-translate-y-2 hover:bg-blue-50 transition duration-300"
+                className="bg-white p-6 rounded-xl shadow-sm border border-gray-100 hover:shadow-xl hover:-translate-y-1.5 hover:border-blue-200 transition-all duration-300"
               >
-                <div className="text-3xl mb-3">{item.icon}</div>
-                <h3 className="text-base font-semibold mb-2">{item.title}</h3>
-                <p className="text-gray-700 text-[14px] leading-relaxed">{item.body}</p>
+                <div className="w-11 h-11 rounded-xl bg-blue-50 text-[#003B7E] border border-blue-100 flex items-center justify-center mb-4">
+                  <SectorIcon name={item.icon} />
+                </div>
+                <h3 className="text-base font-bold text-gray-900 mb-2">{item.title}</h3>
+                <p className="text-gray-600 text-[14px] leading-relaxed">{item.body}</p>
               </div>
             ))}
           </div>
@@ -872,10 +1241,13 @@ export default function Hero() {
       </section>
 
       {/* ── FAQ ── */}
-      <section className="py-14 px-6">
+      <section className="bg-white py-16 px-6 border-t border-gray-100">
         <div className="text-center mb-10">
-          <h2 className="font-semibold text-[#003B7E] text-2xl tracking-wide">
-            FREQUENTLY ASKED QUESTIONS — LASER MACHINES
+          <span className="text-blue-600 text-xs font-bold tracking-widest uppercase">
+            Got Questions?
+          </span>
+          <h2 className="font-bold text-[#003B7E] text-2xl sm:text-3xl tracking-wide mt-1.5">
+            FREQUENTLY ASKED QUESTIONS
           </h2>
         </div>
         <div className="max-w-3xl mx-auto">
